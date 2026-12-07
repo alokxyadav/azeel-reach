@@ -72,7 +72,7 @@ function Compose() {
         </div>
         <aside className="card h-fit space-y-3 p-5 text-sm">
           <p className="font-medium">How this was personalised</p>
-          <p className="muted">Engine: <span className="chip-green">{engine === "ollama" ? "Open-source model (Ollama)" : engine === "template" ? "Deterministic template" : "Edited manually"}</span></p>
+          <p className="muted">Engine: <span className="chip-green">{engine === "ollama" ? "Open-source AI model" : engine === "template" ? "Deterministic template" : "Edited manually"}</span></p>
           <ul className="list-disc space-y-1 pl-4 muted">{(notes.length ? notes : ["Uses only details from your profile and the stored company record."]).map((n, i) => <li key={i}>{n}</li>)}</ul>
           <p className="font-medium">Sources</p>
           <ul className="space-y-1 text-xs"><li><a className="text-brand-dark underline dark:text-brand" href={s.source_url} target="_blank" rel="noopener noreferrer">Company source</a></li><li><a className="text-brand-dark underline dark:text-brand" href={f.source_url} target="_blank" rel="noopener noreferrer">Founder source</a></li></ul>
